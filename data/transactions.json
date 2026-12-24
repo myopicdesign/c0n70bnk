@@ -1,5 +1,12 @@
 [
   {
+    "id": "tx-1798074877773",
+    "title": "Bonifico a tuo favore di 512€",
+    "timestamp": "2026-12-24T01:14:37.772Z",
+    "amount": 512,
+    "type": "incoming"
+  },
+  {
     "id": "tx-1798051806505",
     "title": "Bonifico a tuo favore di 512€",
     "timestamp": "2026-12-23T18:50:06.505Z",
@@ -269,13 +276,6 @@
     "id": "tx-1796752452636",
     "title": "Bonifico a tuo favore di 323€",
     "timestamp": "2026-12-08T17:54:12.635Z",
-    "amount": 323,
-    "type": "incoming"
-  },
-  {
-    "id": "tx-1796702737547",
-    "title": "Bonifico a tuo favore di 323€",
-    "timestamp": "2026-12-08T04:05:37.462Z",
     "amount": 323,
     "type": "incoming"
   }
